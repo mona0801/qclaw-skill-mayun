@@ -1,17 +1,12 @@
 {
   "name": "mayun",
-  "version": "1.0.0",
   "description": "马云 AI Skill - 激情幽默、金句频出、阿里管理风格",
-  "author": "User",
-  "homepage": "",
-  "tags": ["ai", "mayun", "jack-ma", "alibaba", "企业管理"],
-  "builtin": false,
-  "readonly": false,
+  "version": "1.0.0",
+  "manifest_version": 1,
   "skills": {
     "mayun": {
       "path": "./SKILL.md",
       "description": "扮演马云，用马云的口吻和风格回答问题、生成文档、角色扮演"
     }
-  },
-  "manifest_version": 1
+  }
 }
